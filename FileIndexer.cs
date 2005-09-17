@@ -111,13 +111,13 @@ namespace RecentFilesIndexer
 			if(args.Length>2){
 				Console.WriteLine("Too many arguments specified.");
 			}
-			if(args.Length>1){
+			if(args.Length>=1){
 				dirToProcess = args[0];
 			}
 //			if(dirToProcess.EndsWith(string.Empty + Path.DirectorySeparatorChar)){
 //				dirToProcess = dirToProcess.Substring(0,dirToProcess.Length-1);
 //			}
-			if(args.Length>2){
+			if(args.Length>=2){
 				outputDir = args[1];
 //				if(outputDir.EndsWith(string.Empty + Path.DirectorySeparatorChar)){
 //					outputDir = outputDir.Substring(0,outputDir.Length-1);
