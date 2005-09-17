@@ -1,0 +1,21 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecentFilesIndexer", "RecentFilesIndexer.csproj", "{62FBD44C-0062-4699-AD37-F3259E6CFBBE}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{62FBD44C-0062-4699-AD37-F3259E6CFBBE}.Debug.ActiveCfg = Debug|.NET
+		{62FBD44C-0062-4699-AD37-F3259E6CFBBE}.Debug.Build.0 = Debug|.NET
+		{62FBD44C-0062-4699-AD37-F3259E6CFBBE}.Release.ActiveCfg = Release|.NET
+		{62FBD44C-0062-4699-AD37-F3259E6CFBBE}.Release.Build.0 = Release|.NET
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal
