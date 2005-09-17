@@ -225,7 +225,7 @@ namespace RecentFilesIndexer
 				for ( int i = 0; i < fileList.Count; i++ )  {
 					sb.Append("<li>");
 					string s = (string) fileList.GetKey(i);
-					s = s.Remove(0,_locationOfFiles.Length +1);
+					s = s.Remove(0,_locationOfFiles.Length);
 					sb.Append(s);
 					sb.Append("</li>");
 					sb.Append(newline);
