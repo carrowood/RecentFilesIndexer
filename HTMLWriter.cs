@@ -41,7 +41,8 @@ namespace RecentFilesIndexer
 	public class HTMLWriter
 	{
 		private NewFileList _fileList;
-		private string _locationOfFiles = string.Empty;
+        private string _locationOfFiles = string.Empty;
+        private string sectionTitleSummary = "Summary: File Count by Age";
 		private string sectionTitle1Day = "Added in the last 24 hours";
 		private string sectionTitle7Days = "Added in the last 7 days";
 		private string sectionTitle14Days = "Added in the last 14 days";
@@ -130,9 +131,11 @@ namespace RecentFilesIndexer
 			sb.Append("<body>");
 			sb.Append(newline);
 			sb.Append("<h1>" + "Recently Added Files" + "</h1><a name=\"top\"></a>");
-			sb.Append(newline);
+            sb.Append(newline);
 			sb.Append(BuildSectionLinks(newline));
-			sb.Append(newline);
+            sb.Append(newline);
+            sb.Append(BuildSectionSummary(newline));
+            sb.Append(newline);
 			sb.Append(BuildSectionLast1Days(newline));
 			sb.Append(newline);
 			sb.Append(BuildSectionLast7Days(newline));
@@ -154,6 +157,49 @@ namespace RecentFilesIndexer
 
 			return sb.ToString();
 		}
+
+
+        private string BuildSectionSummary(string newline)
+        {
+            StringBuilder sb = new StringBuilder();
+            sb.Append("<a name=\"Summary\"></a><h2>" + sectionTitleSummary + "</h2>");
+            sb.Append(newline);
+
+            sb.Append("01 days: ");
+            sb.Append(_fileList.FilesCreatedLast1Day.Count);
+            sb.Append("<br>");
+
+            sb.Append("07 days: ");
+            sb.Append(_fileList.FilesCreatedLast7Days.Count);
+            sb.Append("<br>");
+
+            sb.Append("14 days: ");
+            sb.Append(_fileList.FilesCreatedLast14Days.Count);
+            sb.Append("<br>");
+
+            sb.Append("30 days: ");
+            sb.Append(_fileList.FilesCreatedLast30Days.Count);
+            sb.Append("<br>");
+
+            sb.Append("60 days: ");
+            sb.Append(_fileList.FilesCreatedLast60Days.Count);
+            sb.Append("<br>");
+
+            sb.Append("90 days: ");
+            sb.Append(_fileList.FilesCreatedLast90Days.Count);
+            sb.Append("<br>");
+
+            sb.Append("180 days: ");
+            sb.Append(_fileList.FilesCreatedLast180Days.Count);
+            sb.Append("<br>");
+
+
+            sb.Append("<br><a href=\"#top\">top</a><br>");
+            sb.Append(newline);
+            sb.Append("</div>");
+            sb.Append(newline);
+            return sb.ToString();
+        }
 
 		private string BuildSectionLinks(string newline){
 			StringBuilder sb = new StringBuilder();
